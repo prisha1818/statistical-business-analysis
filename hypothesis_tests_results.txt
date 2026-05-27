@@ -1,0 +1,17 @@
+HYPOTHESIS TEST RESULTS
+
+1. One Sample T-Test
+Purpose:
+Check whether average Total Sales differs from expected value.
+
+2. Independent T-Test
+Purpose:
+Compare Total Sales between North and South regions.
+
+3. ANOVA Test
+Purpose:
+Compare Total Sales across multiple regions.
+
+Interpretation:
+If p-value < 0.05:
+Result is statistically significant.
